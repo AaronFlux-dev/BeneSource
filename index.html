@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Resource Dashboard</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="/assets/custom.css">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npmbootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+    <!-- Inter Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Hanken Grotesk Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <!-- Source Sans 3 -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@200;300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+</head>
+
+<body>
+    <div class="d-flex">
+        <!-- ASIDE SIDEBAR -->
+        <aside class="sidebar d-flex justyfy-content-between flex-column" id="sidebar">
+            <div class="top">
+                <div class="sidebar-top">
+                    <div class="brand ">
+                        <img src="/assets/images/logo.svg" alt="" class="logo">
+                    </div>
+                    <div class="d-flex align-items-center user border-top border-bottom border-2">
+                        <div class="d-flex col-lg-12 align-items-center justify-content-center">
+                            <div class="col-lg-8">
+                                <strong>John Doe</strong>
+                                <div class="text-muted small">johndoe@gmail.com</div>
+                            </div>
+                            <div class="col-lg-4">
+                                <div style="text-align: end;">
+                                    <a href="#">
+                                        <svg width="36" height="36" viewBox="0 0 36 36" fill="none"
+                                            xmlns="http://www.w3.org/2000/svg">
+                                            <g filter="url(#filter0_d_8154_654)">
+                                                <rect width="32" height="32" rx="16" transform="matrix(-1 0 0 1 34 1)"
+                                                    fill="white" shape-rendering="crispEdges" />
+                                                <rect x="-0.5" y="0.5" width="31" height="31" rx="15.5"
+                                                    transform="matrix(-1 0 0 1 33 1)" stroke="#DFE1E7"
+                                                    shape-rendering="crispEdges" />
+                                                <path
+                                                    d="M18.7809 17.0005L15.481 20.3003L16.4238 21.2431L20.6665 17.0005L16.4238 12.7578L15.481 13.7006L18.7809 17.0005Z"
+                                                    fill="#0062F9" />
+                                            </g>
+                                            <defs>
+                                                <filter id="filter0_d_8154_654" x="0" y="0" width="36" height="36"
+                                                    filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+                                                    <feFlood flood-opacity="0" result="BackgroundImageFix" />
+                                                    <feColorMatrix in="SourceAlpha" type="matrix"
+                                                        values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0"
+                                                        result="hardAlpha" />
+                                                    <feOffset dy="1" />
+                                                    <feGaussianBlur stdDeviation="1" />
+                                                    <feComposite in2="hardAlpha" operator="out" />
+                                                    <feColorMatrix type="matrix"
+                                                        values="0 0 0 0 0.0509804 0 0 0 0 0.0509804 0 0 0 0 0.0705882 0 0 0 0.06 0" />
+                                                    <feBlend mode="normal" in2="BackgroundImageFix"
+                                                        result="effect1_dropShadow_8154_654" />
+                                                    <feBlend mode="normal" in="SourceGraphic"
+                                                        in2="effect1_dropShadow_8154_654" result="shape" />
+                                                </filter>
+                                            </defs>
+                                        </svg>
+                                    </a>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+                <div class="sidebar-buttons">
+                    <a href="#" class="active">
+                        <i class="bi bi-folder me-2"></i> Resources
+                    </a>
+                    <a href="#">
+                        <i class="bi bi-question-circle me-2"></i> FAQs
+                    </a>
+                    <a href="#">
+                        <i class="bi bi-file-earmark-text me-2"></i> Terms of Use
+                    </a>
+                </div>
+            </div>
+            <div class="mt-auto sidebar-bottom">
+                <div class="top-content">
+                    <h3 class="small text-muted text-center">Need assistance?</h3>
+                    <button class=" w-100 secondary-btn">Contact Us</button>
+                </div>
+                <div class="bottom-content">
+                    <a href="#" class="w-100 transection-btn">
+
+                        <svg width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="0.5" y="0.5" width="27" height="27" rx="13.5" stroke="#DFE1E7" />
+                            <path fill-rule="evenodd" clip-rule="evenodd"
+                                d="M8.72528 11.108C8.30163 11.277 8 11.6921 8 12.1744V20.3803C8 21.0112 8.51615 21.5271 9.14685 21.5271H18.8529C19.4838 21.5271 19.9998 21.0112 19.9998 20.3803V12.1744C19.9998 11.7142 19.7254 11.3153 19.3321 11.1327C19.186 11.0652 19.0236 11.0273 18.8527 11.0273H9.14685C8.99842 11.0273 8.85603 11.0558 8.72528 11.108ZM14.6609 16.9462C15.2066 16.6955 15.5856 16.1444 15.5856 15.5046C15.5856 14.629 14.8757 13.9191 14.0001 13.9191C13.1245 13.9191 12.4146 14.629 12.4146 15.5046C12.4146 16.1444 12.7934 16.6953 13.3393 16.9462V18.4204C13.3393 18.5387 13.4361 18.6356 13.5544 18.6356H14.446C14.5643 18.6356 14.6611 18.5387 14.6611 18.4204L14.6609 16.9462Z"
+                                fill="url(#paint0_linear_8168_2270)" />
+                            <path fill-rule="evenodd" clip-rule="evenodd"
+                                d="M14.0295 7.36619C15.9187 7.36619 17.4501 8.8976 17.4501 10.7866C17.4501 10.8676 17.4472 10.9479 17.4418 11.0273H18.8531C19.0239 11.0273 19.1863 11.0653 19.3324 11.1327C19.3397 11.0183 19.3432 10.9028 19.3432 10.7866C19.3434 7.85179 16.9645 5.47266 14.0295 5.47266C11.0945 5.47266 8.71582 7.85179 8.71582 10.7864C8.71582 10.8945 8.71894 11.0015 8.72538 11.1077C8.85614 11.0558 8.99853 11.0269 9.14695 11.0269H10.6175C10.6118 10.9475 10.6091 10.8672 10.6091 10.7861C10.6091 8.89719 12.1406 7.36577 14.0295 7.36577V7.36619Z"
+                                fill="url(#paint1_linear_8168_2270)" />
+                            <path fill-rule="evenodd" clip-rule="evenodd"
+                                d="M9.14685 11.8229H18.8529C19.0238 11.8229 19.1862 11.8609 19.3323 11.9287C19.7256 12.111 20 12.5099 20 12.9701V12.1744C20 11.7142 19.7256 11.3153 19.3323 11.1327C19.1862 11.0652 19.0238 11.0273 18.8529 11.0273H9.14685C8.99842 11.0273 8.85603 11.056 8.72528 11.1082C8.30163 11.277 8 11.6921 8 12.1744V12.9701C8 12.4879 8.30163 12.0727 8.72528 11.9037C8.85603 11.8518 8.99842 11.8229 9.14685 11.8229Z"
+                                fill="#0062F9" />
+                            <defs>
+                                <linearGradient id="paint0_linear_8168_2270" x1="13.6611" y1="22.4684" x2="13.6611"
+                                    y2="11.5915" gradientUnits="userSpaceOnUse">
+                                    <stop stop-color="#002D76" />
+                                    <stop offset="1" stop-color="#0062F9" />
+                                </linearGradient>
+                                <linearGradient id="paint1_linear_8168_2270" x1="13.7295" y1="11.6401" x2="13.7295"
+                                    y2="5.77679" gradientUnits="userSpaceOnUse">
+                                    <stop stop-color="#002D76" />
+                                    <stop offset="1" stop-color="#0062F9" />
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                        Secure Transaction Enabled
+                    </a>
+                    <p>Benefit Service Center, Inc. © 2025</p>
+
+                </div>
+            </div>
+        </aside>
+
+        <!-- MAIN CONTENT -->
+        <div class="flex-grow-1 content-body">
+
+            <!-- TOP BAR -->
+            <div class="top-bar d-flex justify-content-between align-items-center">
+                <div class="mobile-logo col-lg-4">
+                    <img src="/assets/images/logo.svg" alt="">
+                </div>
+                <div class="search-box col-lg-8 d-flex justify-content-end gap-3">
+                    <div class="input-group w-50 search">
+                        <span class="input-group-text bg-white border-end-0">
+                            <i class="bi bi-search"></i>
+                        </span>
+                        <input type="text" class="form-control" placeholder="What are you looking for?">
+                        <div class="search-box-content">
+                            <div class="not-found">
+                                <img src="/assets/images/search-result.svg" alt="">
+                                <div class="content">
+                                    <h3>No results found.</h3>
+                                    <p>Please try a different search.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="d-flex gap-2">
+                        <select class="form-select">
+                            <option>🇺🇸</option>
+                            <option>🇨🇦</option>
+                        </select>
+                    </div>
+                    <button class="hamburger" id="hamburger">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+            </div>
+
+            <div class="mobile-bottom-header d-flex d-md-none gap-3" id="mobile-bottom-header">
+                <div class="search-box">
+                    <div class="input-group w-50 search">
+                        <span class="input-group-text bg-white border-end-0">
+                            <i class="bi bi-search"></i>
+                        </span>
+                        <input type="text" class="form-control" placeholder="What are you looking for?">
+                        <div class="search-box-content">
+                            <div class="not-found">
+                                <img src="/assets/images/search-result.svg" alt="">
+                                <div class="content">
+                                    <h3>No results found.</h3>
+                                    <p>Please try a different search.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="d-flex d-md-none gap-2 layout-shift-btns">
+                    <button class="btn btn-outline-secondary grid" onclick="setGrid()">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path
+                                d="M5 11C4.45 11 3.97917 10.8042 3.5875 10.4125C3.19583 10.0208 3 9.55 3 9V5C3 4.45 3.19583 3.97917 3.5875 3.5875C3.97917 3.19583 4.45 3 5 3H9C9.55 3 10.0208 3.19583 10.4125 3.5875C10.8042 3.97917 11 4.45 11 5V9C11 9.55 10.8042 10.0208 10.4125 10.4125C10.0208 10.8042 9.55 11 9 11H5ZM5 21C4.45 21 3.97917 20.8042 3.5875 20.4125C3.19583 20.0208 3 19.55 3 19V15C3 14.45 3.19583 13.9792 3.5875 13.5875C3.97917 13.1958 4.45 13 5 13H9C9.55 13 10.0208 13.1958 10.4125 13.5875C10.8042 13.9792 11 14.45 11 15V19C11 19.55 10.8042 20.0208 10.4125 20.4125C10.0208 20.8042 9.55 21 9 21H5ZM15 11C14.45 11 13.9792 10.8042 13.5875 10.4125C13.1958 10.0208 13 9.55 13 9V5C13 4.45 13.1958 3.97917 13.5875 3.5875C13.9792 3.19583 14.45 3 15 3H19C19.55 3 20.0208 3.19583 20.4125 3.5875C20.8042 3.97917 21 4.45 21 5V9C21 9.55 20.8042 10.0208 20.4125 10.4125C20.0208 10.8042 19.55 11 19 11H15ZM15 21C14.45 21 13.9792 20.8042 13.5875 20.4125C13.1958 20.0208 13 19.55 13 19V15C13 14.45 13.1958 13.9792 13.5875 13.5875C13.9792 13.1958 14.45 13 15 13H19C19.55 13 20.0208 13.1958 20.4125 13.5875C20.8042 13.9792 21 14.45 21 15V19C21 19.55 20.8042 20.0208 20.4125 20.4125C20.0208 20.8042 19.55 21 19 21H15ZM5 9H9V5H5V9ZM15 9H19V5H15V9ZM15 19H19V15H15V19ZM5 19H9V15H5V19Z"
+                                fill="#6C7383" />
+                        </svg>
+                    </button>
+                    <button class="btn btn-outline-secondary list" onclick="setList()">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path
+                                d="M10 19C9.71667 19 9.47917 18.9042 9.2875 18.7125C9.09583 18.5208 9 18.2833 9 18C9 17.7167 9.09583 17.4792 9.2875 17.2875C9.47917 17.0958 9.71667 17 10 17H20C20.2833 17 20.5208 17.0958 20.7125 17.2875C20.9042 17.4792 21 17.7167 21 18C21 18.2833 20.9042 18.5208 20.7125 18.7125C20.5208 18.9042 20.2833 19 20 19H10ZM10 13C9.71667 13 9.47917 12.9042 9.2875 12.7125C9.09583 12.5208 9 12.2833 9 12C9 11.7167 9.09583 11.4792 9.2875 11.2875C9.47917 11.0958 9.71667 11 10 11H20C20.2833 11 20.5208 11.0958 20.7125 11.2875C20.9042 11.4792 21 11.7167 21 12C21 12.2833 20.9042 12.5208 20.7125 12.7125C20.5208 12.9042 20.2833 13 20 13H10ZM10 7C9.71667 7 9.47917 6.90417 9.2875 6.7125C9.09583 6.52083 9 6.28333 9 6C9 5.71667 9.09583 5.47917 9.2875 5.2875C9.47917 5.09583 9.71667 5 10 5H20C20.2833 5 20.5208 5.09583 20.7125 5.2875C20.9042 5.47917 21 5.71667 21 6C21 6.28333 20.9042 6.52083 20.7125 6.7125C20.5208 6.90417 20.2833 7 20 7H10ZM5 20C4.45 20 3.97917 19.8042 3.5875 19.4125C3.19583 19.0208 3 18.55 3 18C3 17.45 3.19583 16.9792 3.5875 16.5875C3.97917 16.1958 4.45 16 5 16C5.55 16 6.02083 16.1958 6.4125 16.5875C6.80417 16.9792 7 17.45 7 18C7 18.55 6.80417 19.0208 6.4125 19.4125C6.02083 19.8042 5.55 20 5 20ZM5 14C4.45 14 3.97917 13.8042 3.5875 13.4125C3.19583 13.0208 3 12.55 3 12C3 11.45 3.19583 10.9792 3.5875 10.5875C3.97917 10.1958 4.45 10 5 10C5.55 10 6.02083 10.1958 6.4125 10.5875C6.80417 10.9792 7 11.45 7 12C7 12.55 6.80417 13.0208 6.4125 13.4125C6.02083 13.8042 5.55 14 5 14ZM5 8C4.45 8 3.97917 7.80417 3.5875 7.4125C3.19583 7.02083 3 6.55 3 6C3 5.45 3.19583 4.97917 3.5875 4.5875C3.97917 4.19583 4.45 4 5 4C5.55 4 6.02083 4.19583 6.4125 4.5875C6.80417 4.97917 7 5.45 7 6C7 6.55 6.80417 7.02083 6.4125 7.4125C6.02083 7.80417 5.55 8 5 8Z"
+                                fill="#6C7383" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <!-- PAGE BODY -->
+            <div class="container-fluid grid-mode" id="layout">
+
+                <div class="row inner-content">
+                    <div class="d-none d-md-flex gap-2 layout-shift-btns">
+                        <button class="btn btn-outline-secondary grid" onclick="setGrid()">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none">
+                                <path
+                                    d="M5 11C4.45 11 3.97917 10.8042 3.5875 10.4125C3.19583 10.0208 3 9.55 3 9V5C3 4.45 3.19583 3.97917 3.5875 3.5875C3.97917 3.19583 4.45 3 5 3H9C9.55 3 10.0208 3.19583 10.4125 3.5875C10.8042 3.97917 11 4.45 11 5V9C11 9.55 10.8042 10.0208 10.4125 10.4125C10.0208 10.8042 9.55 11 9 11H5ZM5 21C4.45 21 3.97917 20.8042 3.5875 20.4125C3.19583 20.0208 3 19.55 3 19V15C3 14.45 3.19583 13.9792 3.5875 13.5875C3.97917 13.1958 4.45 13 5 13H9C9.55 13 10.0208 13.1958 10.4125 13.5875C10.8042 13.9792 11 14.45 11 15V19C11 19.55 10.8042 20.0208 10.4125 20.4125C10.0208 20.8042 9.55 21 9 21H5ZM15 11C14.45 11 13.9792 10.8042 13.5875 10.4125C13.1958 10.0208 13 9.55 13 9V5C13 4.45 13.1958 3.97917 13.5875 3.5875C13.9792 3.19583 14.45 3 15 3H19C19.55 3 20.0208 3.19583 20.4125 3.5875C20.8042 3.97917 21 4.45 21 5V9C21 9.55 20.8042 10.0208 20.4125 10.4125C20.0208 10.8042 19.55 11 19 11H15ZM15 21C14.45 21 13.9792 20.8042 13.5875 20.4125C13.1958 20.0208 13 19.55 13 19V15C13 14.45 13.1958 13.9792 13.5875 13.5875C13.9792 13.1958 14.45 13 15 13H19C19.55 13 20.0208 13.1958 20.4125 13.5875C20.8042 13.9792 21 14.45 21 15V19C21 19.55 20.8042 20.0208 20.4125 20.4125C20.0208 20.8042 19.55 21 19 21H15ZM5 9H9V5H5V9ZM15 9H19V5H15V9ZM15 19H19V15H15V19ZM5 19H9V15H5V19Z"
+                                    fill="#6C7383" />
+                            </svg>
+                        </button>
+                        <button class="btn btn-outline-secondary list" onclick="setList()">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none">
+                                <path
+                                    d="M10 19C9.71667 19 9.47917 18.9042 9.2875 18.7125C9.09583 18.5208 9 18.2833 9 18C9 17.7167 9.09583 17.4792 9.2875 17.2875C9.47917 17.0958 9.71667 17 10 17H20C20.2833 17 20.5208 17.0958 20.7125 17.2875C20.9042 17.4792 21 17.7167 21 18C21 18.2833 20.9042 18.5208 20.7125 18.7125C20.5208 18.9042 20.2833 19 20 19H10ZM10 13C9.71667 13 9.47917 12.9042 9.2875 12.7125C9.09583 12.5208 9 12.2833 9 12C9 11.7167 9.09583 11.4792 9.2875 11.2875C9.47917 11.0958 9.71667 11 10 11H20C20.2833 11 20.5208 11.0958 20.7125 11.2875C20.9042 11.4792 21 11.7167 21 12C21 12.2833 20.9042 12.5208 20.7125 12.7125C20.5208 12.9042 20.2833 13 20 13H10ZM10 7C9.71667 7 9.47917 6.90417 9.2875 6.7125C9.09583 6.52083 9 6.28333 9 6C9 5.71667 9.09583 5.47917 9.2875 5.2875C9.47917 5.09583 9.71667 5 10 5H20C20.2833 5 20.5208 5.09583 20.7125 5.2875C20.9042 5.47917 21 5.71667 21 6C21 6.28333 20.9042 6.52083 20.7125 6.7125C20.5208 6.90417 20.2833 7 20 7H10ZM5 20C4.45 20 3.97917 19.8042 3.5875 19.4125C3.19583 19.0208 3 18.55 3 18C3 17.45 3.19583 16.9792 3.5875 16.5875C3.97917 16.1958 4.45 16 5 16C5.55 16 6.02083 16.1958 6.4125 16.5875C6.80417 16.9792 7 17.45 7 18C7 18.55 6.80417 19.0208 6.4125 19.4125C6.02083 19.8042 5.55 20 5 20ZM5 14C4.45 14 3.97917 13.8042 3.5875 13.4125C3.19583 13.0208 3 12.55 3 12C3 11.45 3.19583 10.9792 3.5875 10.5875C3.97917 10.1958 4.45 10 5 10C5.55 10 6.02083 10.1958 6.4125 10.5875C6.80417 10.9792 7 11.45 7 12C7 12.55 6.80417 13.0208 6.4125 13.4125C6.02083 13.8042 5.55 14 5 14ZM5 8C4.45 8 3.97917 7.80417 3.5875 7.4125C3.19583 7.02083 3 6.55 3 6C3 5.45 3.19583 4.97917 3.5875 4.5875C3.97917 4.19583 4.45 4 5 4C5.55 4 6.02083 4.19583 6.4125 4.5875C6.80417 4.97917 7 5.45 7 6C7 6.55 6.80417 7.02083 6.4125 7.4125C6.02083 7.80417 5.55 8 5 8Z"
+                                    fill="#6C7383" />
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="col-lg-6 col-xl-6 col-12 tabscolumn" id="tabsColumn">
+
+                        <div class="text">
+                            <h1>Resource Links</h1>
+                            <p>Click on each category to see corresponding resource links.</p>
+                        </div>
+
+                        <div id="resource-tabs"></div>
+                    </div>
+
+                    <!-- RIGHT PANEL (GRID MODE) -->
+                    <div class="col-lg-6 right-panel" id="right-panel">
+
+                        <div class="back-to-links d-md-none">
+                            <a class="back-to-resource-link"><svg xmlns="http://www.w3.org/2000/svg" width="6"
+                                    height="9" viewBox="0 0 6 9" fill="none">
+                                    <path
+                                        d="M1.8856 4.2427L5.18547 0.9429L4.24267 9.99239e-05L7.41809e-07 4.2427L4.24267 8.48535L5.18547 7.54255L1.8856 4.2427Z"
+                                        fill="#0062F9" />
+                                </svg> &nbsp;Back to Resource Links</a>
+                        </div>
+
+                        <div id="content" class="h-100 d-flex align-items-center flex-column rounded">
+                            <div
+                                class="d-flex align-items-center justify-content-center gap-2 flex-column h-100 d-flex justify-content-center align-items-center flex-column rounded">
+                                <img src="/assets/images/Search.svg" alt="">
+                                <p class="empty-text">Select a category to see corresponding resource links.</p>
+                            </div>
+
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+
+
+
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+        <script type="module" src="/assets/script.js"></script>
+
+        <div id="toast" class="toast">Link copied to clipboard</div>
+</body>
+
+</html>
